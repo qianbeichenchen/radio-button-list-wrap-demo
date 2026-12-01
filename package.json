@@ -1,0 +1,13 @@
+{
+  "name": "radio-button-list-wrap-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "验证 SpreadJS RadioButtonList 长选项标签的换行与自适应行高",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@grapecity-software/spread-sheets": "19.2.3"
+  }
+}
